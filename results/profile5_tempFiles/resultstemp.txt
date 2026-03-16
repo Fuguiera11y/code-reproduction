@@ -1,0 +1,1 @@
+e = -0.035429 cm/month, m = -65.8971 Mg/ha/year, k = 0.0300 cm2/month, kv = 0.0165 cm2/month, Experimental-inventory = 683 Bq/m2, Simulated-inventory = 676 Bq/m2
